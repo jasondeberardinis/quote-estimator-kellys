@@ -1,0 +1,22 @@
+{
+  "baseRates": {
+    "labor": {
+      "standard": 75,
+      "senior": 95,
+      "emergency": 150
+    },
+    "minimumCharge": 150
+  },
+  "services": {
+    "general": {
+      "basePrice": 100,
+      "estimatedHours": 2
+    }
+  },
+  "markups": {
+    "materials": 1.25,
+    "rush": 1.5,
+    "emergency": 2.0
+  },
+  "taxRate": 0.0825
+}

@@ -1,0 +1,13 @@
+{
+  "customerName": "John Smith",
+  "customerEmail": "john.smith@example.com",
+  "customerPhone": "512-555-1234",
+  "customerAddress": "456 Oak Street, Austin, TX 78702",
+  "serviceType": "lawn-maintenance",
+  "jobDescription": "Weekly lawn maintenance for front and back yard. Approximately 5000 sq ft. Need mowing, edging, and blowing. Also interested in shrub trimming quarterly.",
+  "propertyType": "residential",
+  "squareFootage": 5000,
+  "urgency": "standard",
+  "preferredDate": "2024-01-15",
+  "specialRequests": "Please avoid disturbing the flower beds near the front porch."
+}

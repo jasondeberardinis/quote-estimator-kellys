@@ -1,0 +1,82 @@
+{
+  "services": [
+    {
+      "id": "patio-build-out",
+      "name": "Patio Build Out",
+      "description": "Complete patio construction including excavation, gravel base, and surface installation",
+      "category": "hardscaping",
+      "keywords": ["patio", "hardscape", "pavers", "concrete pad", "outdoor living", "patio installation"],
+      "supportsVisualization": true
+    },
+    {
+      "id": "lawn-maintenance",
+      "name": "Lawn Maintenance",
+      "description": "Complete lawn care including mowing, edging, and blowing",
+      "category": "maintenance",
+      "keywords": ["lawn care", "yard maintenance", "grass cutting", "weekly service"]
+    },
+    {
+      "id": "lawn-mowing",
+      "name": "Lawn Mowing",
+      "description": "Basic lawn mowing service",
+      "category": "maintenance",
+      "keywords": ["mowing", "cut grass", "mow lawn", "grass"]
+    },
+    {
+      "id": "tree-trimming",
+      "name": "Tree Trimming",
+      "description": "Professional tree pruning and trimming services",
+      "category": "tree-care",
+      "keywords": ["tree", "trim", "prune", "branches", "limbs", "tree service"]
+    },
+    {
+      "id": "shrub-trimming",
+      "name": "Shrub Trimming",
+      "description": "Shrub and hedge trimming and shaping",
+      "category": "maintenance",
+      "keywords": ["shrub", "hedge", "bush", "trim", "shape"]
+    },
+    {
+      "id": "mulching",
+      "name": "Mulching",
+      "description": "Mulch installation for beds and landscaping",
+      "category": "landscaping",
+      "keywords": ["mulch", "bed", "flower bed", "garden bed"]
+    },
+    {
+      "id": "spring-cleanup",
+      "name": "Spring Cleanup",
+      "description": "Comprehensive spring yard cleanup and preparation",
+      "category": "seasonal",
+      "keywords": ["spring", "cleanup", "clean up", "seasonal", "debris"]
+    },
+    {
+      "id": "fall-cleanup",
+      "name": "Fall Cleanup",
+      "description": "Fall leaf removal and winterization prep",
+      "category": "seasonal",
+      "keywords": ["fall", "autumn", "leaves", "leaf removal", "cleanup", "winterize"]
+    },
+    {
+      "id": "flower-bed-installation",
+      "name": "Flower Bed Installation",
+      "description": "New flower bed design and installation",
+      "category": "landscaping",
+      "keywords": ["flower bed", "garden", "planting", "install", "new bed"]
+    },
+    {
+      "id": "irrigation-repair",
+      "name": "Irrigation Repair",
+      "description": "Sprinkler system repairs and adjustments",
+      "category": "irrigation",
+      "keywords": ["irrigation", "sprinkler", "water", "repair", "fix", "broken"]
+    },
+    {
+      "id": "sod-installation",
+      "name": "Sod Installation",
+      "description": "New sod installation for lawns",
+      "category": "landscaping",
+      "keywords": ["sod", "new lawn", "grass installation", "turf", "resod"]
+    }
+  ]
+}

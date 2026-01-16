@@ -1,0 +1,154 @@
+{
+  "baseRates": {
+    "labor": {
+      "standard": 65,
+      "senior": 85,
+      "emergency": 130
+    },
+    "minimumCharge": 125
+  },
+  "services": {
+    "patio-build-out": {
+      "basePrice": 500,
+      "estimatedHours": 16,
+      "materials": [
+        { "name": "Excavation & Grading", "unitCost": 3.50, "unitsPerSqFt": 1 },
+        { "name": "Gravel Base (4-inch)", "unitCost": 2.25, "unitsPerSqFt": 1 },
+        { "name": "Surface Material", "unitCost": 4.50, "unitsPerSqFt": 1.05,
+          "variants": {
+            "pavers": 4.50,
+            "concrete": 6.00,
+            "brick": 8.00,
+            "natural-stone": 12.00
+          }
+        },
+        { "name": "Polymeric Sand", "unitCost": 0.75, "unitsPerSqFt": 1 },
+        { "name": "Edge Restraints", "unitCost": 3.50, "perimeter": true }
+      ]
+    },
+    "lawn-maintenance": {
+      "basePrice": 45,
+      "perSqFtRate": 0.015,
+      "minimumSqFt": 1000,
+      "estimatedHours": 1.5,
+      "materials": [
+        {
+          "name": "Fuel & Equipment",
+          "unitCost": 15,
+          "unitsPerSqFt": 0.001
+        }
+      ]
+    },
+    "lawn-mowing": {
+      "basePrice": 35,
+      "perSqFtRate": 0.012,
+      "minimumSqFt": 1000,
+      "estimatedHours": 1
+    },
+    "tree-trimming": {
+      "basePrice": 150,
+      "estimatedHours": 3,
+      "materials": [
+        {
+          "name": "Disposal Fees",
+          "unitCost": 50
+        }
+      ]
+    },
+    "shrub-trimming": {
+      "basePrice": 75,
+      "estimatedHours": 2
+    },
+    "mulching": {
+      "basePrice": 50,
+      "perSqFtRate": 0.08,
+      "minimumSqFt": 100,
+      "estimatedHours": 2,
+      "materials": [
+        {
+          "name": "Premium Mulch (per cubic yard)",
+          "unitCost": 45,
+          "unitsPerSqFt": 0.01
+        }
+      ]
+    },
+    "spring-cleanup": {
+      "basePrice": 200,
+      "perSqFtRate": 0.02,
+      "minimumSqFt": 2000,
+      "estimatedHours": 4,
+      "materials": [
+        {
+          "name": "Debris Removal",
+          "unitCost": 75
+        }
+      ]
+    },
+    "fall-cleanup": {
+      "basePrice": 250,
+      "perSqFtRate": 0.025,
+      "minimumSqFt": 2000,
+      "estimatedHours": 5,
+      "materials": [
+        {
+          "name": "Leaf Removal & Disposal",
+          "unitCost": 100
+        }
+      ]
+    },
+    "flower-bed-installation": {
+      "basePrice": 100,
+      "perSqFtRate": 0.5,
+      "minimumSqFt": 25,
+      "estimatedHours": 3,
+      "materials": [
+        {
+          "name": "Topsoil & Amendments",
+          "unitCost": 30,
+          "unitsPerSqFt": 0.02
+        },
+        {
+          "name": "Edging Materials",
+          "unitCost": 25
+        }
+      ]
+    },
+    "irrigation-repair": {
+      "basePrice": 125,
+      "estimatedHours": 2,
+      "materials": [
+        {
+          "name": "Sprinkler Parts",
+          "unitCost": 35
+        }
+      ]
+    },
+    "sod-installation": {
+      "basePrice": 200,
+      "perSqFtRate": 0.75,
+      "minimumSqFt": 200,
+      "estimatedHours": 4,
+      "materials": [
+        {
+          "name": "Premium Sod (per sq ft)",
+          "unitCost": 0.45,
+          "unitsPerSqFt": 1
+        },
+        {
+          "name": "Soil Preparation",
+          "unitCost": 100
+        }
+      ]
+    },
+    "general": {
+      "basePrice": 100,
+      "estimatedHours": 2
+    }
+  },
+  "markups": {
+    "materials": 1.25,
+    "rush": 1.5,
+    "emergency": 2.0
+  },
+  "taxRate": 0.0825
+}

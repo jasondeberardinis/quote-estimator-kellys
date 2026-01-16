@@ -1,0 +1,17 @@
+{
+  "companyName": "Kelly's Landscaping",
+  "logo": "https://kellyslandscaping.example.com/logo.png",
+  "colors": {
+    "primary": "#2E7D32",
+    "secondary": "#81C784",
+    "accent": "#FFC107"
+  },
+  "contact": {
+    "phone": "(512) 555-LAWN",
+    "email": "quotes@kellyslandscaping.com",
+    "address": "123 Green Valley Road, Austin, TX 78701",
+    "website": "https://kellyslandscaping.com"
+  },
+  "voiceTone": "Friendly, professional, and down-to-earth. We're a local family business that treats every yard like our own. We use straightforward language, avoid jargon, and always emphasize our commitment to quality and customer satisfaction.",
+  "tagline": "Your Yard, Our Passion"
+}

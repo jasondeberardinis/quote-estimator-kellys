@@ -1,0 +1,20 @@
+{
+  "quoteEmail": {
+    "subject": "Your Quote from {{companyName}} - #{{quoteId}}",
+    "preheader": "Thank you for your interest! Here's your personalized quote.",
+    "ctaText": "View Full Quote",
+    "footerText": "This quote is valid for 30 days from the date of issue."
+  },
+  "followUpEmail": {
+    "subject": "Following Up on Your Quote - {{companyName}}",
+    "preheader": "We wanted to check in about your recent quote request.",
+    "ctaText": "Review Quote",
+    "footerText": "Questions? Reply to this email or call us directly."
+  },
+  "acceptedEmail": {
+    "subject": "Quote Accepted - Next Steps from {{companyName}}",
+    "preheader": "Great news! Here's what happens next.",
+    "ctaText": "Schedule Service",
+    "footerText": "We look forward to working with you!"
+  }
+}

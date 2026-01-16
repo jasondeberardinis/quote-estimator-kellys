@@ -1,0 +1,11 @@
+{
+  "customerName": "Demo Customer",
+  "customerEmail": "jakeobrien2323@gmail.com",
+  "customerPhone": "512-555-1234",
+  "customerAddress": "123 Demo Street, Austin, TX 78701",
+  "serviceType": "lawn-maintenance",
+  "jobDescription": "Weekly lawn maintenance for front and back yard. Property is approximately 5000 square feet. Need regular mowing, edging, and leaf blowing.",
+  "propertyType": "residential",
+  "squareFootage": 5000,
+  "urgency": "standard"
+}
